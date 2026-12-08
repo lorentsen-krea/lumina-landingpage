@@ -1,11 +1,13 @@
 
+
 /* CSS-VARIABLER */
 
 :root {
     /* INDSÆT CSS-KODE 1 HER */
---primary-color:#DAA691;
---secondary-color:#533E3A;
---white:#ffffff;
+--primary-color:#BB8585;
+--secondary-color:#292622;
+--white:#F7F5F0;
+--font-family: "Roboto", sans-serif;
 
 
     --font-size-small: 13px;
@@ -51,23 +53,19 @@ header {
     justify-content: space-between;
     z-index: 1000;
 }
-
-header .brand img {
-    width: 200px;
-    height: auto;
-    display: block;
-    display: flex;
-    align-self: left;
-}
-
 header .brand {
-    font-size: var(--font-size-xxl);
-    font-weight: var(--font-weight-bold);
-    color:var(--primary-color);
-    letter-spacing: 2px;
+    font-family: "Roboto", sans-serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #292622;
+    letter-spacing: 6px;
     text-decoration: none;
 }
 
+
+header .navbar {
+    margin-left: auto;
+}
 header .navbar ul {
     /* INDSÆT CSS-KODE 5 HER */
     list-style: none;
@@ -84,7 +82,7 @@ header .navbar ul li a {
     color:var(--secondary-color);
     display: block;
     padding: 15px 10px;
-    font-size: 20px;
+    font-size: 16px;
     font-weight: var(--font-weight-normal);
     font-family:"Roboto", sans-serif;
     text-decoration: none;
@@ -103,7 +101,7 @@ header .navbar ul li a:hover {
 
 header label {
     display: none;
-    color: var(--secondary-color);
+    color: #292622;
     font-size: var(--font-size-large);
     font-weight: var(--font-weight-semibold);
     cursor: pointer;
@@ -160,7 +158,7 @@ img{
 }
 
 .hero-content h1 {
-    color: var(--white);
+    color:#292622;
     font-size: 120px;
     font-weight: var(--font-weight-normal);
     text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
@@ -169,7 +167,7 @@ img{
 }
 
 .hero-content h2 {
-    color: var(--white);
+    color: #292622;
     font-size: 47px;
     font-weight: var(--font-weight-normal);
     font-family: "Roboto", sans-serif;
@@ -194,7 +192,7 @@ img{
     border: none;
     border-radius: 999px;
     background-color:var(--primary-color);
-    color:#533E3A;
+    color:#292622;
     font-size: 28px;
     font-weight: var(--font-weight-semibold);
     font-family: "Roboto", sans-serif;
@@ -210,7 +208,6 @@ img{
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
-
 
 
 
