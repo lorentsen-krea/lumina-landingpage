@@ -3,7 +3,6 @@
 /* CSS-VARIABLER */
 
 :root {
-    /* INDSÆT CSS-KODE 1 HER */
 --primary-color:#BB8585;
 --secondary-color:#292622;
 --white:#F7F5F0;
@@ -57,7 +56,7 @@ header .brand {
     font-family: "Roboto", sans-serif;
     font-size: 32px;
     font-weight: 600;
-    color: #292622;
+    color: var(--secondary-color);
     letter-spacing: 6px;
     text-decoration: none;
 }
@@ -101,7 +100,7 @@ header .navbar ul li a:hover {
 
 header label {
     display: none;
-    color: #292622;
+    color: var(--secondary-color);
     font-size: var(--font-size-large);
     font-weight: var(--font-weight-semibold);
     cursor: pointer;
@@ -148,24 +147,30 @@ img{
     text-align: left;
 }
 
-.hero-content h1 {
-    color:#292622;
-    font-size: 120px;
-    font-weight: var(--font-weight-normal);
-    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
-    font-family: "Lora", serif;
-    margin-bottom: -15px;
+.product-name {
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin-bottom: 24px;
 }
 
-.hero-content h2 {
-    color: #292622;
-    font-size: 47px;
-    font-weight: var(--font-weight-normal);
-    font-family: "Roboto", sans-serif;
-    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
+.hero-content h1 {
+    color: var(--secondary-color);
+    font-family: "Lora", serif;
+    font-size: 64px;
+    line-height: 72px;
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: 32px;
+}
+
+.hero-description {
+    font-size: 20px;
+    line-height: 28px;
+    margin-bottom: 16px;
+}
+
+.price {
+    font-size: 24px;
+    font-weight: var(--font-weight-semibold);
 }
 
 .hero > img:not(.hero-product):not(.review) {
@@ -183,7 +188,7 @@ img{
     border: none;
     border-radius: 999px;
     background-color:var(--primary-color);
-    color:#292622;
+    color:var(--secondary-color);
     font-size: 28px;
     font-weight: var(--font-weight-semibold);
     font-family: "Roboto", sans-serif;
@@ -195,7 +200,7 @@ img{
 }
 
 .hero-button:hover {
-    background-color: #B07B65;
+    background-color: var(--primary-color);
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
