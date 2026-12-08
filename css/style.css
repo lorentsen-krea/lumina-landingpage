@@ -203,7 +203,8 @@ img{
     margin-top: 16px;
 }
 
-.hero-button:hover {
+.hero-button:hover,
+.bag-button:hover {
     background-color: var(--hover-color);
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
@@ -247,8 +248,15 @@ img{
     margin: 0 auto;
 }
 
+
 .color-options {
     min-height: 500px;
+}
+
+.color-options h3 {
+    font-family: "Roboto", serif;
+    font-size: 24px;
+    font-weight: var(--font-weight-semibold);
 }
 
 .mood-options {
