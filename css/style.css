@@ -261,6 +261,7 @@ img{
 
 .mood-options {
     min-height: 500px;
+    
 }
 .color-swatches {
     display: flex;
@@ -290,4 +291,37 @@ img{
 
 .lavender-mist {
     background-color: #9F8D9D;
+}
+
+.mood-options h2 {
+    font-family: "Lora", serif;
+    font-size: 40px;
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: 16px;
+}
+.mood-buttons {
+    display: flex;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.mood-buttons button {
+    padding: 12px 24px;
+    border-radius: 100px;
+    border: none;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.chill {
+    background-color: #B1BDD7;
+}
+
+.sunset {
+    background-color: #E6B588;
+}
+
+.party {
+    background-color: #D2B8E3;
 }
