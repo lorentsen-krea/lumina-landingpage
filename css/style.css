@@ -103,14 +103,13 @@ header .navbar ul li a:hover {
     width: 40px;
     height: 40px;
     padding: 8px;
-    border-radius: 50%;
+    border-radius: 30%;
 
 }
 
 .header-icons img:hover {
     background-color: var(--primary-color);
 }
-
 
 
 header label {
@@ -185,12 +184,14 @@ img{
 }
 
 
-.hero-button {
+.hero-button,
+.bag-button {
     display: block;
     width: 100%;
     max-width: 460px;
     padding: 14px 24px;
-    border-radius: 999px;
+    border-radius: 100px;
+    border: none;
     background-color: var(--primary-color);
     color: var(--secondary-color);
     font-size: 20px;
@@ -233,6 +234,12 @@ img{
     padding: 60px 40px;
     gap: 40px;
 }
+
+.sticky-product {
+    position: sticky;
+    top: 120px;
+    align-self: start;
+}
 .sticky-product img {
     width: 75%;
     height: auto;
@@ -247,4 +254,32 @@ img{
 .mood-options {
     min-height: 500px;
 }
+.color-swatches {
+    display: flex;
+    gap: 16px;
+    margin: 24px 0;
+}
 
+.color-swatches button {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+
+.moonlight-white {
+    background-color: #D5CAC2;
+}
+
+.sage-green {
+    background-color: #808577;
+}
+
+.dusty-rose {
+    background-color: #AB8682;
+}
+
+.lavender-mist {
+    background-color: #9F8D9D;
+}
