@@ -103,7 +103,7 @@ header .navbar ul li a:hover {
     width: 40px;
     height: 40px;
     padding: 8px;
-    border-radius: 70%;
+    border-radius: 50%;
 
 }
 
@@ -209,8 +209,42 @@ img{
 }
 
 
+.color-heading {
+    background-color: var(--green-beige);
+    text-align: center;
+    padding: 24px;
+}
 
+.color-heading h2 {
+    font-family: "Lora", serif;
+    font-size: 40px;
+    font-weight: var(--font-weight-semibold);
+    color: var(--secondary-color);
+}
 
+.color-heading p {
+    font-size: 20px;
+}
 
+.product-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: var(--white);
+    padding: 60px 40px;
+    gap: 40px;
+}
+.sticky-product img {
+    width: 75%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
 
+.color-options {
+    min-height: 500px;
+}
+
+.mood-options {
+    min-height: 500px;
+}
 
