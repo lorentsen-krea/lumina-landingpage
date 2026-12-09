@@ -277,6 +277,16 @@ img{
     cursor: pointer;
 }
 
+.color-swatches button.active {
+    outline: 2px solid var(--secondary-color);
+    outline-offset: 4px;
+}
+
+.mood-buttons button.active {
+    outline: 2px solid var(--secondary-color);
+    outline-offset: 4px;
+}
+
 .moonlight-white {
     background-color: #D5CAC2;
 }

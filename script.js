@@ -16,8 +16,12 @@ function updateImage() {
 
 colorButtons.forEach(function(button) {
     button.addEventListener("click", function() {
-        selectedColor = button.className;
+        selectedColor = button.classList[0];
         colorName.textContent = button.getAttribute("aria-label");
+        colorButtons.forEach(function(button) {
+            button.classList.remove("active");
+});
+        button.classList.add("active"); 
         updateImage();
     });
 });
