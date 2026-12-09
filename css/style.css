@@ -276,7 +276,6 @@ img{
     border: none;
     cursor: pointer;
 }
-
 .color-swatches button.active {
     outline: 2px solid var(--secondary-color);
     outline-offset: 4px;
